@@ -69,7 +69,7 @@ Change these values at the top of `main.py`:
 
 | Parameter | Default | Description |
 | --- | --- | --- |
-| `num_class` | 4 | Number of classes in each output |
+| `num_class` | 4 | Number of classes in each output. Also change the `4` in `preprocessing` and `preprocessing2` |
 | `epochs` | 20 | Number of training epochs |
 | `batch_size` | 8 | Images per batch from each dataset |
 | `ImgSize` | 224 | Image width and height in pixels |
