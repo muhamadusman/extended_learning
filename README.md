@@ -80,9 +80,9 @@ Change these values at the top of `main.py`:
 If you use this code in your research, please cite this repository:
 
 ```bibtex
-@software{usmanakbar2024extended,
+@software{akbar2024extended,
   title  = {Extended Learning},
-  author = {Usman Akbar, Muhammad},
+  author = {Akbar, Muhammad Usman},
   year   = {2024},
   url    = {https://github.com/muhamadusman/extended_learning}
 }
