@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite this repository."
+title: "Extended Learning"
+type: software
+authors:
+  - family-names: "Usman Akbar"
+    given-names: "Muhammad"
+date-released: "2024-05-31"
+repository-code: "https://github.com/muhamadusman/extended_learning"
+license: Apache-2.0
